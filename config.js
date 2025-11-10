@@ -11,9 +11,10 @@ const PATH = {
   REGISTER: "/register",
   DASHBOARD: "/dashboard",
   ADMIN_DASHBOARD: "/admin-dashboard",
-  USER_DASHBOARD: "/user-dashboard", 
+  USER_DASHBOARD: "/user-dashboard",
   MANAGER_DASHBOARD: "/manager-dashboard",
   LANDING_PAGE: "/landing-page",
+  SUPPLIER_DASHBOARD: "/supplier-dashboard",
 };
 
 const TOASTER_STYLING_VALUES = {
@@ -30,17 +31,16 @@ const PAGINATION_PAGE_SIZE = 10;
 
 // Role-based access configuration
 const ROLE_PERMISSIONS = {
-  SUPERADMIN: ['admin', 'manager', 'user'],
-  ADMIN: ['manager', 'user'],
-  MANAGER: ['user'],
-  USER: []
+  SUPERADMIN: ["admin", "manager", "user"],
+  ADMIN: ["manager", "user"],
+  MANAGER: ["user"],
+  USER: [],
 };
 
-export { 
-  ERROR, 
-  PATH, 
-  TOASTER_STYLING_VALUES, 
+export {
+  ERROR,
+  PATH,
+  TOASTER_STYLING_VALUES,
   PAGINATION_PAGE_SIZE,
-  ROLE_PERMISSIONS 
+  ROLE_PERMISSIONS,
 };
-

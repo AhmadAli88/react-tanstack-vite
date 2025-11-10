@@ -1,13 +1,14 @@
-import axios from 'axios';
-import useAuthStore from '@/store/authStore';
+import axios from "axios";
+import useAuthStore from "@/store/authStore";
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'YOUR_API_URL_HERE';
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL || 'https://airport-booking-be.vercel.app"';
 
 // Create axios instance
 const apiClient = axios.create({
   baseURL: API_BASE_URL,
   headers: {
-    'Content-Type': 'application/json',
+    "Content-Type": "application/json",
   },
 });
 
@@ -32,7 +33,7 @@ apiClient.interceptors.response.use(
     if (error.response?.status === 401) {
       // Token expired or invalid
       useAuthStore.getState().clearUser();
-      window.location.href = '/';
+      window.location.href = "/";
     }
     return Promise.reject(error);
   }
